@@ -6,12 +6,14 @@
 # The Thomistic Institute
 
 [Quantum Mechanics and the Principle of Non-Contradiction (Aquinas 101) The Thomistic Institute](https://www.youtube.com/watch?v=qwxF7httROU&t=6s)  
-[Science Needs Interpretation (Aquinas 101) The Thomistic Institute](https://www.youtube.com/watch?v=GQXOgp6fYdk)
 
+[Science Needs Interpretation (Aquinas 101) The Thomistic Institute](https://www.youtube.com/watch?v=GQXOgp6fYdk)
 
 ---
 
 ## Gabriele Carcassi
+
+[The proper relativistic extension of Hamiltonian mechanics Gabriele Carcassi](https://www.youtube.com/watch?v=rSENP-dAs3Q)  
 
 [What are quantum superpositions, really? Fundraiser Gabriele Carcassi](https://www.youtube.com/watch?v=VKz4HWr64Wk)  
 
