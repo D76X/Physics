@@ -1,10 +1,21 @@
-# Mr. Physik and 
+# Mr. Physik and Mr. Mathematik
 
 [Mr. Physik](https://www.youtube.com/@mrphysik)  
-
 [Mr. Mathematik](https://www.youtube.com/@mrmathematik)   
 
 ---
+
+# Mr. Physik 
+
+[Mr. Physik](https://www.youtube.com/@mrphysik)  
+
+---
+
+# Mr. Mathematik
+
+[Mr. Mathematik](https://www.youtube.com/@mrmathematik)   
+
+[What Is LEAN? How It Checks Mathematics Mr. Mathematik](https://www.youtube.com/watch?v=6aMre8V376E&t=119s)  
 
 [Mathematics of General Relativity by Mr. Mathematik](https://www.youtube.com/playlist?list=PLfp2ReU22_Rs)  
 
