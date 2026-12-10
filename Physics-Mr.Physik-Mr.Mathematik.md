@@ -9,6 +9,8 @@
 
 [Mr. Physik](https://www.youtube.com/@mrphysik)  
 
+[LIVE LEAN ORG](https://live.lean-lang.org/)
+
 ---
 
 # Mr. Mathematik
