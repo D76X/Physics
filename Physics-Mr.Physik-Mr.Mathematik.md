@@ -25,6 +25,8 @@
 
 [Covectors: The Other Half of a Vector | Mathematics of General Relativity, Ep. 2 Mr. Mathematik and Mr. Physik](https://www.youtube.com/watch?v=9NanKNflhYk&t=496s)  
 
+[What Is a Tensor? The Transformation Law (Part 3) Mr. Mathematik](https://www.youtube.com/watch?v=lvW8XPPyMZY)  
+
 ---
 
 [Topology, Explained by Mr. Mathematik](https://www.youtube.com/playlist?list=PLIIE5sk6Kacc)  
